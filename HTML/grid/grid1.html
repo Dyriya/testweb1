@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layout Design</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #d9d9d9; }
+
+    /* ====== PAGE WRAPPER ====== */
+    .wrapper{
+      max-width: 1200px;
+      margin: 20px auto;
+      border: 4px solid #bbb;
+      background: #e6e6e6;
+    }
+
+    /* ====== HEADER ====== */
+    .header{
+      background: #0b0ea6;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 18px;
+      border-bottom: 4px solid #a8a8a8;
+    }
+
+    .logo{
+      width: 48px;
+      height: 48px;
+      background: white;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border: 2px solid rgba(0,0,0,.2);
+    }
+
+    .logo img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .header-buttons{
+      display: flex;
+      gap: 14px;
+    }
+
+    .header-buttons .btn{
+      width: 60px;
+      height: 28px;
+      background: #bfbfbf;
+      border-radius: 7px;
+      border: 2px solid rgba(255,255,255,.35);
+    }
+
+    /* ====== TOP SECTION ====== */
+    .top{
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 18px;
+      padding: 18px;
+    }
+
+    .hero-card{
+      background: #f3f3f3;
+      border: 3px solid #a8a8a8;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 260px;
+    }
+
+    .hero-card img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .text-card{
+      background: #e2e2e2;
+      border-radius: 6px;
+      padding: 12px;
+    }
+
+    .line{
+      height: 16px;
+      background: #bdbdbd;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+
+    .line.big{ height: 22px; }
+    .line.blue{ background: #41a5ff; height: 22px; }
+    .line.short{ width: 70%; }
+    .line.mid{ width: 85%; }
+    .line.tiny{ width: 55%; }
+
+    /* ====== CARDS SECTION ====== */
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      padding: 0 18px 18px;
+    }
+
+    .card{
+      background: #f7f7f7;
+      border: 3px solid #a8a8a8;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 220px;
+    }
+
+    .card img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 900px){
+      .top{ grid-template-columns: 1fr; }
+      .cards{ grid-template-columns: 1fr; }
+      .hero-card{ height: 220px; }
+      .card{ height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="logo">
+        <!-- Replace with your logo -->
+        <img src="https://i.imgur.com/7yUvePI.png" alt="logo">
+      </div>
+
+      <div class="header-buttons">
+        <div class="btn"></div>
+        <div class="btn"></div>
+        <div class="btn"></div>
+      </div>
+    </div>
+
+    <!-- TOP CONTENT -->
+    <div class="top">
+      <!-- Left big image -->
+      <div class="hero-card">
+        <!-- Replace with your main image -->
+        <img src="https://images.unsplash.com/photo-1539681203491-666474f7d1c5?q=80&w=1200&auto=format&fit=crop" alt="main">
+      </div>
+
+      <!-- Right text lines (skeleton style) -->
+      <div class="text-card">
+        <div class="line blue"></div>
+        <div class="line big"></div>
+        <div class="line"></div>
+        <div class="line short"></div>
+        <br>
+        <div class="line mid"></div>
+        <div class="line"></div>
+        <div class="line tiny"></div>
+      </div>
+    </div>
+
+    <!-- BOTTOM 3 CARDS -->
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?q=80&w=1000&auto=format&fit=crop" alt="card1">
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1000&auto=format&fit=crop" alt="card2">
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?q=80&w=1000&auto=format&fit=crop" alt="card3">
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

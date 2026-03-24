@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>table</title>
+        <style>
+            /* table,tr,th,td{
+                text-align: center;
+                border: 1px dotted gray;
+                border-collapse: collapse;
+
+            } */
+            th{
+                background-color: pink;
+                overflow: hidden;
+            }
+            table{
+                border-radius: 10px;
+                overflow: hidden;
+                border: 1px solid grey;
+
+            }
+
+            
+        </style>
+    </head>
+    <body>
+        <table border="1" >
+            <colgroup>
+                <col span="2" style="background-color: blue;">
+            </colgroup>
+            
+            <tr >
+                <th >Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+                <th>Sunday</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Java</td>
+                <td>Java</td>
+                <td>Java</td>
+                <td>Java</td>
+                <td>Java</td>
+                <td>Java</td>
+                <td>Java</td>
+                
+            </tr>
+            <tr >
+               
+                
+                <td >Web</td>
+                <td>Web</td>
+                <td>Web</td>
+                <td>Web</td>
+                <td>Web</td>
+                <td>Web</td>
+                
+            </tr>
+
+        </table>
+    </body>
+</html>

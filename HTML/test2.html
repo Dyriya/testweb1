@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+    <style>
+        nav a{
+            color: white;
+            font-weight: 400;
+            text-decoration: none;
+        }
+        nav a:active{
+            border: 1px  #fff solid;
+            background-color: #701705;
+            border-radius: 5px;
+            text-decoration: underline;
+        }
+        nav a:hover{
+            color: #fff;
+            text-decoration: underline;
+        }
+        .herosection{
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .title{
+            width: 50%;
+            
+            
+            justify-items: flex-start;
+            margin-left: 40px;
+           
+
+        }
+        .image_title{
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        
+            
+        }
+        .image_title img{
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+        .button{
+            background-color: #701705;
+            color: white;
+            border: none ;
+            border-radius: 20px;
+            padding: 10px 20px;
+        }
+        .button:hover{
+            background-color: #ae5b4b;
+        }
+        .center_text{
+            text-align: center;
+            font-size: larger;
+        }
+        .center_text_small{
+            text-align: center;
+            font-size: smaller;
+            color: gray;
+        }
+        .container{
+            
+            /* padding: 2px 2px; */
+            display: flex;
+            justify-content: flex-start;
+            height: 300px;
+            align-items: center;
+            gap: 20px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+
+        }
+        
+         .card{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+
+         }
+        .card img{
+            width: 190px;
+            border-radius: 5px;
+            height: 230px;
+        }
+        .fullCard{
+            /* overflow-x: auto; */
+            box-shadow: 0 1px 2px 0 rgba(0,0,0,0.2);
+            border-radius: 5px;
+            margin: 2px 5px;
+            background-color: #dddddd;
+            height: 300px;
+            width: 250px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            overflow: hidden;
+            flex-shrink: 0;
+            
+        }
+        
+        
+        
+    </style>
+</head>
+<body>
+    <div style="display: flex; justify-content: space-between;align-items: center;background-color: rgb(92, 10, 10);height: 50px; padding: 3px;  ">
+        <b style="color: white;margin-left: 10px;">HIMe </b>
+        <nav style="display: flex; gap: 20px; color: grey;">
+            
+            <a href="#" >Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Service</a>
+            <a href="#">Contact Us</a>
+            
+        </nav>
+        <button style="margin-right: 10px;"> Sign Up </button>
+    </div>
+    <div class="herosection">
+        <div class="title">
+            <h1>We create <br><span style="color: chocolate;">solution</span>for <br>your business</h1>
+            <p>Our team keeps a keep eye on emerging trends <br> and technologies to ensure your maketing <br> capargin remain cutting-edge.</p>
+            <button class="button"> Get Started</button>
+            
+
+
+
+        </div>
+        <div class="image_title">
+            <img class="image_title1" src="https://i.pinimg.com/736x/a9/04/3c/a9043cd75da7aac2882042a76e388ebb.jpg" alt="">
+        </div>
+    </div>
+    <p class="center_text"><strong>Our Feature Product</strong></p>
+    <p class="center_text_small">choose what product you want to</p>
+
+    <div  class="container">
+        <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+         <div class="fullCard">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a1/6a/b7/a16ab73f227b7edfad3d2a190ecc01e4.jpg" alt="">
+                <br>
+                <div>hello</div>
+            </div>
+        </div>
+        
+
+    </div>
+    
+</body>
+</html>

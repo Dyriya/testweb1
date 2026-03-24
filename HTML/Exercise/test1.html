@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family:"Poppins";
+            width: 210mm;
+            height: 297mm;
+            box-sizing: border-box;
+            background-color: white;
+            box-shadow: 0 0 5px rgb(134, 137, 137);
+            
+            margin: 10mm auto;
+            border-radius: 10px;
+            padding: 30px;
+        }
+        #image_cv{
+
+           display: flex;
+            /* justify-content: center; */
+            /* align-items: center; */
+            justify-content: center;
+            
+        }img:hover{
+            transform: scale(1.1);
+        }
+        img{
+            border: 3px solid skyblue;
+        }
+        .profile{
+            
+            text-align: center;
+        }
+        .content{
+            display: flex;
+            gap: 30px;
+        }
+        #header{
+            background-color: rgb(31, 97, 97);
+            padding: 10px;
+            border-radius: 10px;
+            color: white;
+        }
+        .left , .right{
+            /* padding: 20px; */
+            width: 50%;
+
+        }
+        body{
+            table-layout: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile" >
+        <div id="image_cv">
+            <img style="width: 120px;height: 120px;border-radius: 50%;" src="https://i.pinimg.com/736x/ba/c0/4a/bac04ad95bdffdd0bec0594b747b9f88.jpg" alt="image_cv">
+        </div>
+        <p style="font-size:larger ;"><b>Dy Riya</b></p>
+        <p style="color: grey;">CLEANER</p>
+    </div>
+    <div class="content">
+        <div class="left">
+            <div>
+                <p id="header">Personal Information</p>
+                <p><b>Name:</b> Dy Riya</p>
+                <p><b>Age:</b>19</p>
+                <p><b>Email:</b>dyriya399@gmail.com</p>
+                <p><b>Phone:</b>081780552</p>
+            </div>
+            <div>
+                <p id="header">Skills</p>
+                <ul>
+                    <li>HTML/CSS</li>
+                    <li>PostgreSQL</li>
+                    <li>ReactJS</li>
+                    <li>NextJS</li>
+                    <li>Spring_Boot</li>
+                </ul>
+            </div>
+            <div>
+                <p id="header">Education</p>
+                <p><b>Bacelor of Information Technology</b></p>
+                <p>National Univerity of management, 2024- Present</p>
+            </div>
+
+        </div>
+        <div class="right">
+            <div>
+                <p id="header">Work Experience</p>
+                <p><b>Position: </b>Google Drive</p>
+                <p><b>Duration:</b>2024-2025</p>
+                <ul>
+                    <li>Managed and organises Google Drive document efficiently.</li>
+                    <li>Collaborated with team members for data entry tasks.</li>
+                    <li>Ensured proper categorization and security of digital files.</li>
+                </ul>
+            </div>
+        </div>  
+    </div>
+</body>
+</html>
